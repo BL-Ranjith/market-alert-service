@@ -41,6 +41,9 @@ public class User {
     @Column(nullable = false)
     private boolean active = true;
 
+    @Column(nullable = false)
+    private boolean deleted = false;
+
     @Column(name = "created_date", updatable = false)
     private LocalDateTime createdAt = LocalDateTime.now();
 
